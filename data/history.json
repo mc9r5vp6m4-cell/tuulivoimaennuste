@@ -4502,5 +4502,13 @@
     "hour": 2,
     "weekday": 0,
     "isWeekend": 0
+  },
+  {
+    "timestamp": "2026-12-28T07:49:09.909211+00:00",
+    "price": null,
+    "windActual": 5323.97,
+    "hour": 9,
+    "weekday": 0,
+    "isWeekend": 0
   }
 ]
